@@ -9,7 +9,7 @@ if (canvas) {
 }
 
 startCountdown({
-  deadline: "2026-06-12T09:00:00",
+  deadline: "2026-06-12T00:00:00",
   selector: "#countdown",
   onEnd: () => {
     document.querySelector(".download").classList.add("stopped");
